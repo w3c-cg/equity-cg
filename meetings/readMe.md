@@ -2,6 +2,22 @@
 
 ## 2026 Minutes
 
+### Agenda for 7 Dec 2026
+
+- Attendees: Jessie, Beckett, Mitchell, Jen
+
+#### Agenda items
+
+- TPAC review
+
+- TAG request: brought TAG's Societal Impact Questionnaire to this group's attention and invite your feedback and contributions. While it is a published Note, the document is not written in stone, and it continues to evolve with input from the community. The Societal Impact Questionnaire (https://www.w3.org/TR/societal-impact-questionnaire/) starts from the position that the web should help people and benefit society. It asks anyone building web technologies to think through hard questions. Who does a new technology affect? How can it be misused? What happens when it reaches billions of people? There is a short blogpost about the Note: https://www.w3.org/blog/2026/tag-note-explained-self-review-questionnaire/ The questionnaire already touches equity in a number of its questions and examples. There is a modest attempt at making it more explicit in https://github.com/w3ctag/societal-impact-questionnaire/pull/61, where your feedback would be much appreciated.
+
+- Case Studies reminder: wrap up outstanding items to share the case studies on GitHub by January 2027.
+
+- Strategic planning discussion: reviewed the working Mural. Jen will draft more strategic planning activities for the Mural
+
+- Jen will adjust the time to start at 8 am Boston 9 pm Singapore 1 pm London.
+
 ### Agenda for 27 Oct 2026 (TPAC Day 2)
 - Attendees: Jen Strickland, Beckett LeClair, Jessie Hoong, Keng, Jeff Adams, Jeffery Yasskin, Mitchell Evan, Sarven Capadisli
 
